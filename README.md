@@ -29,7 +29,9 @@ security headers, structured logging, and basic penetration testing.
 | Access `/api/profile` with a valid token | 200 OK, returns user data | ✅ Pass |
 | `nmap -p 3000 -sV localhost` while server running | Port 3000 open | ✅ Pass |
 
-Screenshots: [`screenshots/`](screenshots/)
+Screenshots: [`screenshots/`]
+
+
 
 ## Installation
 
